@@ -1,0 +1,28 @@
+{
+  "name": "lifeos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LIFEOS — AI-Powered Personal Life Operating System",
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:api": "pnpm --filter @lifeos/api dev",
+    "dev:web": "pnpm --filter @lifeos/web dev",
+    "dev:mobile": "pnpm --filter @lifeos/mobile start",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "db:generate": "pnpm --filter @lifeos/database generate",
+    "db:migrate": "pnpm --filter @lifeos/database migrate",
+    "db:seed": "pnpm --filter @lifeos/database seed"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
